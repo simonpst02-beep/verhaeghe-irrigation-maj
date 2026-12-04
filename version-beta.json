@@ -1,5 +1,5 @@
 {
-  "version": "2.9.1",
-  "code": 43,
-  "notes": "Version bêta : bouton « Dicter mes heures » dans Heures (OT, client, préparation, trajets, sur place, pause remplis à la voix, à vérifier avant de valider). Bulle de l'assistant de retour, à droite."
+  "version": "2.9.2",
+  "code": 44,
+  "notes": "Version bêta : dans Heures, bouton « Nettoyage / rangement · OT 99 » pour le temps sans client ni OT (atelier, dépôt, nettoyage, rangement). La dictée le comprend aussi."
 }
