@@ -1,5 +1,5 @@
 {
-  "version": "2.9.1",
-  "code": 43,
-  "notes": "Nouveautés : bouton « Dicter mes heures » dans Heures (le formulaire se remplit à la voix, vous vérifiez puis validez), et la bulle de l'assistant revient sur l'accueil, à droite."
+  "version": "2.9.2",
+  "code": 44,
+  "notes": "Nouveau dans Heures : bouton « Nettoyage / rangement · OT 99 » pour le temps sans client ni OT (atelier, dépôt, nettoyage, rangement). La dictée le comprend aussi."
 }
