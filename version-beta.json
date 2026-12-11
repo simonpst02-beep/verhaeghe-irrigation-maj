@@ -1,5 +1,5 @@
 {
-  "version": "2.9.2",
-  "code": 44,
-  "notes": "Version bêta : dans Heures, bouton « Nettoyage / rangement · OT 99 » pour le temps sans client ni OT (atelier, dépôt, nettoyage, rangement). La dictée le comprend aussi."
+  "version": "2.9.3",
+  "code": 45,
+  "notes": "Version bêta : dans Heures, la pause est maintenant déduite partout (formulaire, récapitulatif, message de validation, détail des lignes, OT, texte copié et PDF), et une pause notée deux fois n'est plus déduite deux fois."
 }
